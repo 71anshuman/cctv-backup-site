@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>CCTV Backup</title>
+<meta name="description" content="CCTV Backup is a small personal tool that records the owner's own home cameras and keeps a copy in the owner's own Google Drive.">
+<link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<main>
+  <div class="card">
+    <h1>CCTV Backup</h1>
+    <p class="muted">A personal home-camera backup tool</p>
+    <p>CCTV Backup is a small personal tool that records the owner's own home security cameras and keeps a copy of the recordings in the owner's own Google Drive. It is <strong>not a public service</strong>: it has no sign-up, no accounts and no other users.</p>
+
+    <h2>What it does</h2>
+    <ul>
+      <li>Records the video streams of the owner's cameras into short video files on the owner's own server.</li>
+      <li>Uploads each finished file to a folder named <code>CCTV</code> in the owner's Google Drive.</li>
+      <li>Automatically deletes recordings after a retention period chosen by the owner.</li>
+      <li>Lets the owner browse and play the recordings on a private, password-protected web page.</li>
+    </ul>
+
+    <h2>Google Drive access</h2>
+    <p>The tool uses the Google Drive API with the narrow <code>https://www.googleapis.com/auth/drive.file</code> scope. With this scope it can only see and manage files that it created itself. It cannot see any other file in the Drive.</p>
+
+    <h2>Privacy</h2>
+    <p>Read the <a href="/privacy/">Privacy Policy</a> to see exactly what data is handled and how.</p>
+  </div>
+  <footer>cctv.71anshuman.com</footer>
+</main>
+</body>
+</html>
